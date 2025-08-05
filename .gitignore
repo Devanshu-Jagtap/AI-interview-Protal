@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Django migrations
+*/migrations/*
+!*/migrations/__init__.py
+
+# Environment
+.env
+venv/
+env/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SQLite DB
+*.sqlite3
+
+# Logs
+*.log
+
+# pytest
+.pytest_cache/
+
+# coverage reports
+htmlcov/
+.coverage
